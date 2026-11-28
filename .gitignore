@@ -9,7 +9,7 @@
 
 # --- Archivos transitorios de la herramienta ---------------------------------
 # Bloqueo de ejecución única y temporales de escritura atómica
-/Scripts/.etl_consolidacion.lock
+/Scripts/.etl_programas.lock
 *.tmp
 
 # --- Temporales de Excel -----------------------------------------------------
