@@ -37,6 +37,10 @@ El reporte de programas del SNIES se publica como un libro de Excel con encabeza
 - Un único registro por código SNIES de programa, con código válido.
 - Trazabilidad de todo registro excluido y de toda anomalía detectada.
 
+**Fuente oficial de los datos.** El archivo `Programas.xlsx` se descarga de la consulta pública de programas del SNIES, del Ministerio de Educación Nacional:
+
+<https://hecaa.mineducacion.gov.co/consultaspublicas/programas>
+
 ## 2. Capacidades
 
 | Capacidad | Descripción |
@@ -213,7 +217,7 @@ python Scripts\etl_programas.py [opciones]
 
 Flujo recomendado para cada actualización del reporte:
 
-1. Copie el nuevo reporte a `Fuentes/` con el nombre `Programas.xlsx`, reemplazando el anterior.
+1. Descargue el reporte de la [consulta pública de programas del SNIES](https://hecaa.mineducacion.gov.co/consultaspublicas/programas) y cópielo a `Fuentes/` con el nombre `Programas.xlsx`, reemplazando el anterior.
 2. Cierre `Salidas/Programas.xlsx` y `Revision/Revision Programas.xlsx` si están abiertos en Excel.
 3. (Recomendado) Ejecute una simulación para anticipar resultados y alertas sin modificar archivos:
 

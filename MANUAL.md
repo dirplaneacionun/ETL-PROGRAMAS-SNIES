@@ -388,7 +388,7 @@ Contiene las filas excluidas por código inválido o repetido. Se escribe en cad
 
 ### 6.1 Actualización estándar del reporte
 
-1. Copie el reporte descargado a `Fuentes/` con el nombre `Programas.xlsx`, reemplazando el anterior.
+1. Descargue el reporte de la consulta pública de programas del SNIES (<https://hecaa.mineducacion.gov.co/consultaspublicas/programas>) y cópielo a `Fuentes/` con el nombre `Programas.xlsx`, reemplazando el anterior.
 2. Cierre en Excel `Salidas/Programas.xlsx` y `Revision/Revision Programas.xlsx`.
 3. Abra una terminal en la carpeta del proyecto.
 4. Ejecute:
